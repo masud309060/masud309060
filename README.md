@@ -63,21 +63,16 @@
 
 <br/>
 
-<a href="https://github.com/masud309060">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=masud309060&theme=buefy&show_icons=true" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=masud309060&theme=buefy&layout=compact" />
-</a>
-
 <br/> <br/> 
 
 #### **🏆🏆Certificates from Programming Hero & Artificial Brix 🏆🏆**
 <div>
       <img 
-      src="https://raw.githubusercontent.com/masud309060/portfolio/main/src/images/resume/1-3042.png" 
+      src="https://raw.githubusercontent.com/masud309060/portfolio/refs/heads/main/src/assets/achievement/certificate_artificial_brix.jpg" 
       height="300"
       />
       <img 
-          src="https://raw.githubusercontent.com/masud309060/portfolio/main/src/images/resume/masudrana_web.jpg" 
+          src="https://raw.githubusercontent.com/masud309060/portfolio/refs/heads/main/src/assets/achievement/certificate_programming_hero.png" 
           height="300"
       />
 </div>
